@@ -12,3 +12,6 @@ id = "0d89198afc05480d8146cf6db8b183d8"
 
 [observability]
 enabled = true
+
+[triggers]
+crons = ["* * * * *"] # Run every minute
