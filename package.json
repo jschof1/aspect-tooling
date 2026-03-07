@@ -1,0 +1,30 @@
+{
+  "name": "aspect-tooling",
+  "version": "1.0.0",
+  "description": "Internal tooling platform for Aspect Studio automations",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@google/genai": "^1.44.0",
+    "hono": "^4.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^3.95.0"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "automation",
+    "slack",
+    "ghl",
+    "gemini"
+  ],
+  "author": "Aspect Studio",
+  "license": "MIT"
+}

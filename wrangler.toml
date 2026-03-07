@@ -1,0 +1,14 @@
+name = "aspect-tooling"
+main = "src/index.ts"
+compatibility_date = "2024-12-18"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+TARGET_SLACK_CHANNEL_ID = "C0AJQNDU0UF"
+
+[[kv_namespaces]]
+binding = "ASPECT_TOOLING"
+id = "0d89198afc05480d8146cf6db8b183d8"
+
+[observability]
+enabled = true
