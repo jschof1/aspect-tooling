@@ -7,7 +7,12 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "tail": "wrangler tail"
+    "tail": "wrangler tail",
+    "gws:setup": "gws auth setup",
+    "gws:login": "gws auth login",
+    "gws:drive": "gws drive files list --fields 'files(id,name,mimeType,modifiedTime)' --orderBy modifiedTime desc",
+    "gws:drive:search": "gws drive files list --q",
+    "gws:drive:upload": "gws drive files create --uploadType multipart"
   },
   "dependencies": {
     "@google/genai": "^1.44.0",
